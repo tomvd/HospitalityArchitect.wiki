@@ -1,0 +1,3 @@
+Depending on your reputation a number of candidates will apply every now and then. You can also actively headhunt a candidate for a fee of 100$. This will immediatly add a new candidate. Every candidate shows a limited amount of info about himself. Before hiring you need to decide on dayshift(9h-16h) or late shift(17h-0h). Once hired, the employee will arrive when their shift starts.
+It is important to keep your employee, this has the advantage it will increase his skill while his wage will stay the same. It also increases employer reputation.
+If the employee his mood drops below his first threshold, there is a chance he will leave. To prevent this, provide everything he needs, a place to sit, a toilet, recreation  etc
