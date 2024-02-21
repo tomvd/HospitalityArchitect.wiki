@@ -1,0 +1,2 @@
+No business without taxes, as there is someone out there that owns the land you are using, you will be taxed for the amount of land you use.
+It might be good to keep that in mind when building too much rooms and facilities upfront, if they dont generate income yet, they can cost you a lot.
