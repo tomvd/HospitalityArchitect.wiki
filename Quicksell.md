@@ -1,0 +1,1 @@
+Random stuff getting in your way you can mostly get rid of using the quicksell button. It will give you roughly half of its market value.
