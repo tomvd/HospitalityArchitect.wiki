@@ -1,2 +1,2 @@
-No business without taxes, as there is someone out there that owns the land you are using, you will be taxed for the amount of land you use.
-It might be good to keep that in mind when building too much rooms and facilities upfront, if they dont generate income yet, they can cost you a lot.
+No business without taxes. Once you start making money 10% of your profits will vanish.
+To counter this you can research tax reduction.
