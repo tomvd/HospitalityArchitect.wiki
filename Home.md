@@ -1,0 +1,7 @@
+Welcome to the HospitalityArchitect wiki!
+
+Hospitality Architect is an overhaul to Rimworld in a way that it becomes a management simulator on top of the construction aspect of Rimworld. It's roots are in Orion's hospitality mod which allows you to let visitors sleep over, entertain them and get their silver. The "Architect" name was chosen because of the vertical road running over your map that transports goods and people is inspired by Prison Architect.
+
+There are few mods that are tightly integrated with Hospitality Architect: Dubs Bad Hygiene and AOBA Camping Tent. These play key roles in the advancement of your hospitality business. Camping tents will be your starting place to get a steady flow of visitors/income without the need to build a lot upfront. Gradually you can expand towards higher tiers of guests.
+
+Browse through the various categories to get to know the details about each of the aspects of hospitality architect.
