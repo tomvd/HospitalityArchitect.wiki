@@ -1,0 +1,1 @@
+Under the finances tab you can find loans. It gives you some financial breathing room when needed/expanding. Make sure you eventually can pay it back.
