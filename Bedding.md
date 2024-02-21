@@ -1,0 +1,3 @@
+One of the biggest chores in the hospitality business is keeping the beds clean. Once a guest leaves, a pile of dirty bedding appears on the bed. You need to make sure the bed gets clean bedding before the next guest arrives.
+There are two ways to clean bedding: using a hand washing spot, similar to a crafting spot, you need to set a forever bill to turn dirty into clean bedding. Or using a washing machine which goes much faster but needs plumbing and electricity.
+There is a third way: buy clean bedding. It might come in handy to keep some in stock.
