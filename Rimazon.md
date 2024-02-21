@@ -1,0 +1,2 @@
+You can chop down trees and craft a bed from it. But we are in a business sim, so you can just order beds in any quality or material you want. It also does not take into account research.
+Don't forget to stack up on meals while you are here. Or do you have a cook on your team?
