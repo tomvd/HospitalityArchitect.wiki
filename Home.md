@@ -4,4 +4,13 @@ Hospitality Architect is an overhaul to Rimworld in a way that it becomes a mana
 
 There are few mods that are tightly integrated with Hospitality Architect: Dubs Bad Hygiene and AOBA Camping Tent. These play key roles in the advancement of your hospitality business. Camping tents will be your starting place to get a steady flow of visitors/income without the need to build a lot upfront. Gradually you can expand towards higher tiers of guests.
 
+
+IMPORTANT Follow these steps to play hospitality architect the way it is ment to be (other ways are UNSUPPORTED):
+Select:
+- the hospitality architect starting scenario
+- cassandra capitalist
+- the hospitality architect difficulty setting
+
+
+
 Browse through the various categories to get to know the details about each of the aspects of hospitality architect.
