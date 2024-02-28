@@ -11,6 +11,7 @@ Select:
 - cassandra capitalist
 - the hospitality architect difficulty setting
 
+NOTE2: guests will not simply, randomly show up as with hospitality. You need to start a marketing campaign first to get influence points with a certain guest type. When guests leave ratings these influence points go up.
 
 
 Browse through the various categories to get to know the details about each of the aspects of hospitality architect.
