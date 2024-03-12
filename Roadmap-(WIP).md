@@ -6,6 +6,7 @@ december 2024: nice to have features implemented
 MVP:
 - make the computer item work: research at 300% and educational games
 - all guest types implemented
+- staff hiring focus on certain jobs
 - more research and events (also trigger-once events)
 - useless alerts removed
 - fix cash register work issue?
