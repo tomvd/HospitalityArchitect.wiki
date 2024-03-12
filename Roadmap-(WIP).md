@@ -21,6 +21,7 @@ must have:
 - code cleanup
 
 nice to have:
+- guest groups of 4 (also as dayguest to restaurant, bar, nightclub)
 - make some items and environment beauty in general have more effect on guests
 - wifi (addon mod?)
 - turn some features into addons: reception, bedding
