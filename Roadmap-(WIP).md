@@ -14,6 +14,8 @@ MVP:
 
 must have:
 - hospitality bar/nightclub
+- staff uniforms
+- staff sick leave
 - VIP guest
 - code cleanup
 
