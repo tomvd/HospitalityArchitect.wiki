@@ -4,18 +4,19 @@ september 2024: all must have features implemented (+ bugfixes ofc)
 december 2024: nice to have features implemented
 
 MVP:
+- make the computer item work: research at 300% and educational games
 - all guest types implemented
 - more research and events (also trigger-once events)
 - useless alerts removed
 - fix cash register work issue?
 - fix refund (refunded guest should not leave review :)
+- youtube (instruction) video
 
 must have:
 - hospitality bar/nightclub
 - VIP guest
 - code cleanup
-- youtube (instruction) video
 
 nice to have:
-- business wifi
-- 
+- wifi (addon mod?)
+- turn some features into addons: reception, bedding
