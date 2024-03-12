@@ -18,5 +18,6 @@ must have:
 - code cleanup
 
 nice to have:
+- make some items and environment beauty in general have more effect on guests
 - wifi (addon mod?)
 - turn some features into addons: reception, bedding
