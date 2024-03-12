@@ -19,9 +19,10 @@ must have:
 - staff sick leave
 - VIP guest
 - code cleanup
+- wifi (addon mod?) - dish(rimlink)-access points
+- check for certain guests on room having Storage Space, Lighting,Room Temperature Control,Work Area / desk with chair (business guest),TV
 
 nice to have:
 - guest groups of 4 (also as dayguest to restaurant, bar, nightclub)
 - make some items and environment beauty in general have more effect on guests
-- wifi (addon mod?)
-- turn some features into addons: reception, bedding
+- turn some features into addons: reception, bedding, wifi
