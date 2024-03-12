@@ -1,1 +1,2 @@
 Random stuff getting in your way you can mostly get rid of using the quicksell button. It will give you roughly half of its market value.
+You can also use it to get rid of chunks and other useless stuff, but it will cost money in that case.
