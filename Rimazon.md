@@ -1,2 +1,2 @@
-You can chop down trees and craft a bed from it. But we are in a business sim, so you can just order beds in any quality or material you want. It also does not take into account research.
+You can chop down trees and craft a bed from it. But we are in a business sim, so you can just order beds in any quality or material you want. You can even buy things here that you did not research yet (since you research how to build it - not how to use it).
 Don't forget to stack up on meals while you are here. Or do you have a cook on your team?
