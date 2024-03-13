@@ -1,1 +1,1 @@
-Under the finances tab you can find loans. It gives you some financial breathing room when needed/expanding. Make sure you eventually can pay it back.
+Under the finances tab you can find loans. It gives you some financial breathing room when needed/expanding. Make sure you eventually can pay it back. You pay 5% interest each day on your debt.
